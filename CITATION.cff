@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it."
+title: "Primes from zero ratios: recovering primes from Riemann zeta zeros sent without units"
+type: software
+authors:
+  - family-names: Kruger
+    given-names: Mark David Louise
+    affiliation: XTP Technologies
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/MarkKruger12/primes-from-zero-ratios"
