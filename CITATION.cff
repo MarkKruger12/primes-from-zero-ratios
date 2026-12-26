@@ -9,4 +9,5 @@ authors:
 version: 1.0.0
 date-released: 2026-12-26
 license: MIT
+doi: 10.5281/zenodo.25656417
 repository-code: "https://github.com/MarkKruger12/primes-from-zero-ratios"

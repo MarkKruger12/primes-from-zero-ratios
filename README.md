@@ -1,5 +1,7 @@
 # Primes from zero ratios
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25656417.svg)](https://doi.org/10.5281/zenodo.25656417)
+
 Send only the ratios of the first 300 Riemann zeta zeros, with no units, and a receiver
 can recover every prime and prime power up to 31 with a Fourier transform.
 
