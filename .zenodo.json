@@ -1,12 +1,12 @@
 {
   "title": "Primes from zero ratios: recovering primes from Riemann zeta zeros sent without units",
   "upload_type": "software",
-  "description": "<p>A Python notebook. Only the ratios of the first 300 Riemann zeta zeros are passed to a receiver, which recovers every prime and prime power up to 31 with a Fourier transform; a random control does not. The underlying mathematics (Riemann's explicit formula) is well known; this is a demonstration framed as a message that needs no shared units. It says nothing about whether such a message is being sent. Code and text were written with Claude (Anthropic) at the author's direction.</p>",
+  "description": "<p>A Python notebook. Only the ratios of the first 300 Riemann zeta zeros are passed to a receiver, which recovers every prime and prime power up to 31 with a Fourier transform. Version 1.1.0 adds the other direction: a tapered sum over primes up to 1,000 gives back the first ten zeros. Each direction has a random control that fails. The underlying mathematics (Riemann's explicit formula) is well known; this is a demonstration framed as a message that needs no shared units. It says nothing about whether such a message is being sent. Code and text were written with Claude (Anthropic) at the author's direction.</p>",
   "creators": [
     {"name": "Kruger, Mark David Louise", "affiliation": "XTP Technologies"}
   ],
   "access_right": "open",
   "license": "mit",
-  "version": "1.0.0",
-  "keywords": ["Riemann zeta function", "prime numbers", "explicit formula", "Fourier transform", "SETI", "quasicrystal"]
+  "version": "1.1.0",
+  "keywords": ["Riemann zeta function", "prime numbers", "explicit formula", "Euler product", "Fourier transform", "SETI", "quasicrystal"]
 }
