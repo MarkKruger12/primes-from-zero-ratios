@@ -1,5 +1,7 @@
 # Primes from zero ratios
 
+[中文版](README.zh-CN.md)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25656415.svg)](https://doi.org/10.5281/zenodo.25656415)
 
 Send only the ratios of the first 300 Riemann zeta zeros, with no units, and a receiver
